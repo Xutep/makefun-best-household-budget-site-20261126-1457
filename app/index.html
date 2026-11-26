@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alder — Household Budget</title>
+<meta name="description" content="Alder is a household budget site: dashboard, transactions, budgets, savings goals, bills and reports for one family's money.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4d38'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23d9a441'%3E%E2%AC%A2%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⬢</span>
+      <span class="brand-text"><strong>Alder</strong><span>Household Budget</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="nav-link" href="#/">Dashboard</a>
+      <a class="nav-link" href="#/transactions">Transactions</a>
+      <a class="nav-link" href="#/budgets">Budgets</a>
+      <a class="nav-link" href="#/goals">Goals</a>
+      <a class="nav-link" href="#/bills">Bills</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="household-line"><strong>The Alder Household</strong> · Maya, Daniel, Sofia (9) &amp; Leo (6) · <span id="month-note"></span></p>
+  <div id="view" aria-live="polite"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Alder — Household Budget.</strong> Your data stays in your browser:
+    nothing you type here is sent anywhere. Figures are the Alder family's
+    example household for November 2026 — add your own and they replace them.</p>
+    <p><button class="btn small ghost" id="reset-data" type="button">Reset to the example data</button></p>
+    <p class="muted">© <span id="year"></span> Alder Household Budget · Made for the make.fun “best household budget site” bounty.</p>
+  </div>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
